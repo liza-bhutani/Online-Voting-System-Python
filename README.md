@@ -1,2 +1,10 @@
 # Online-Voting-System-Python
-A secure, concurrent, and user-friendly online voting system built using Python. This project demonstrates a TCP-based client-server model with multithreading, GUI interfaces for voters and admins, and persistent data storage using CSV files.
+## Features:
+* TCP-based client-server architecture
+* Multithreading for handling multiple voters simultaneously
+* Secure authentication for voters and admin
+* One-person-one-vote enforcement via backend validation
+* GUI for voters and admin built with Tkinter
+* CSV-based database for voters and candidates
+* Thread-safe vote counting using locks
+* Real-time vote tallying and admin dashboard
